@@ -1,0 +1,13 @@
+FONTE 5 — Learn Me A Bitcoin (Greg Walker)
+==========================================
+URL principal:    https://learnmeabitcoin.com/
+Guia iniciantes:  https://learnmeabitcoin.com/beginners/
+Guia técnico:     https://learnmeabitcoin.com/technical/
+
+INSTRUÇÃO PARA O NOTEBOOKLM:
+Ao criar o notebook, clique em "+ Adicionar fonte" → "URL do site"
+e cole a URL: https://learnmeabitcoin.com/beginners/
+
+Esta fonte complementa o whitepaper do Bitcoin (fonte 3), fornecendo
+explicações acessíveis sobre transações, blocos, mineração e chaves
+criptográficas com diagramas e exemplos práticos.
