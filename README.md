@@ -34,9 +34,10 @@ Ao final deste caderno de estudos, o estudante será capaz de:
 | 2 | Desestatização do Dinheiro | Friedrich A. Hayek | 1976 | Português | PDF |
 | 3 | Bitcoin: A Peer-to-Peer Electronic Cash System | Satoshi Nakamoto | 2008 | Inglês | PDF |
 | 4 | The Bullish Case for Bitcoin | Vijay Boyapati | 2018 | Inglês | PDF |
-| 5 | Learn Me A Bitcoin | Greg Walker | 2015– | Inglês | Web |
+| 5 | Learn Me A Bitcoin — Guia de Iniciantes *(compilação)* | Greg Walker | 2015– | Inglês | PDF |
 
-> Todas as fontes são de acesso aberto e gratuito. Os PDFs estão disponíveis na pasta `/fontes/`.
+> Todas as fontes são de acesso aberto e gratuito. Os PDFs estão disponíveis na pasta `/fontes/`.  
+> ⚠️ A fonte 5 é uma compilação do site [learnmeabitcoin.com](https://learnmeabitcoin.com) gerada para uso no NotebookLM (o site original cobre apenas uma página por URL na indexação).
 
 ---
 
@@ -45,19 +46,19 @@ Ao final deste caderno de estudos, o estudante será capaz de:
 ```
 projeto-dio-bitcoin/
 │
-├── README.md                          ← Este arquivo (visão geral do projeto)
-├── miniguia.md                        ← Mini guia de estudos final
+├── README.md                                                   ← Este arquivo (visão geral do projeto)
+├── miniguia.md                                                 ← Mini guia de estudos final
 │
 ├── fontes/
 │   ├── a-desestatizacao-do-dinheiro.pdf
 │   ├── bitcoin-a-peer-to-peer-electronic-cash-system.pdf
 │   ├── o-que-o-governo-fez-com-o-nosso-dinheiro.pdf
 │   ├── the-bullish-case-for-bitcoin.pdf
-│   └── learnmeabitcoin-url.txt        ← URL da fonte web (Greg Walker)
+│   └── learnmeabitcoin-guia-iniciantes.pdf                     ← Compilação do site Greg Walker (para NotebookLM)
 │
 ├── prompts/
-│   ├── prompts-por-objetivo.md        ← Prompts organizados por objetivo de aprendizado
-│   └── prompts-avancados.md           ← Prompts de síntese e análise cruzada
+│   ├── prompts-por-objetivo.md                                 ← Prompts organizados por objetivo de aprendizado
+│   └── prompts-avancados.md                                    ← Prompts de síntese e análise cruzada
 │
 ├── respostas/
 │   ├── sessao-01-contexto-historico.md
@@ -66,40 +67,74 @@ projeto-dio-bitcoin/
 │   └── sessao-04-sintese-cruzada.md
 │
 └── processo/
-    └── engenharia-de-prompts.md       ← Documentação do processo + cicatrizes
+    └── engenharia-de-prompts.md                                ← Documentação do processo + cicatrizes
 ```
 
 ---
 
 ## 🔬 Metodologia
 
-### 1. Configuração do NotebookLM
+### Fase 0 — Configuração do NotebookLM (fazer uma única vez)
 
-1. Acesse [notebooklm.google.com](https://notebooklm.google.com) e crie um novo notebook
-2. Nomeie como: **"A Revolução do Dinheiro — Bitcoin"**
-3. Adicione as fontes na seguinte ordem:
-   - Upload dos 4 PDFs da pasta `/fontes/`
-   - Adicione via URL: `https://learnmeabitcoin.com/beginners/`
-4. Aguarde a indexação completa de todas as fontes antes de iniciar os prompts
+1. Acesse [notebooklm.google.com](https://notebooklm.google.com) e faça login com sua conta Google
+2. Clique em **"Novo notebook"** e nomeie como: `A Revolução do Dinheiro — Bitcoin`
+3. Adicione as 5 fontes clicando em **"+ Adicionar fonte"**:
+   - **"Arquivo"** → upload de `a-desestatizacao-do-dinheiro.pdf`
+   - **"Arquivo"** → upload de `o-que-o-governo-fez-com-o-nosso-dinheiro.pdf`
+   - **"Arquivo"** → upload de `bitcoin-a-peer-to-peer-electronic-cash-system.pdf`
+   - **"Arquivo"** → upload de `the-bullish-case-for-bitcoin.pdf`
+   - **"Arquivo"** → upload de `learnmeabitcoin-guia-iniciantes.pdf`
+4. Aguarde até que **todas as fontes exibam o ícone de check verde** no painel lateral
+5. Clique em cada fonte e confirme que o conteúdo foi carregado corretamente
 
-### 2. Engenharia de Prompts
+> ⚠️ Não execute nenhum prompt antes de confirmar a indexação completa das 5 fontes. Respostas antes da indexação vêm do treinamento geral, não do corpus.
 
-Os prompts foram organizados em **4 grupos temáticos**, com variações testadas para cada objetivo:
+### Fase 1 a 4 — Execução das Sessões de Prompts
 
-| Grupo | Foco | Arquivos |
-|-------|------|----------|
-| A | Contexto histórico e monetário | `prompts/prompts-por-objetivo.md` (seção A) |
-| B | Mecanismo técnico do Bitcoin | `prompts/prompts-por-objetivo.md` (seção B) |
-| C | Bitcoin como bem monetário | `prompts/prompts-por-objetivo.md` (seção C) |
-| D | Síntese e análise cruzada | `prompts/prompts-avancados.md` |
+Os prompts estão organizados em **4 sessões temáticas**. Cada sessão possui um arquivo de registro em `/respostas/` com o texto do prompt embutido para cópia direta, a rubrica de avaliação e campos para documentação.
 
-### 3. Documentação
+| Sessão | Foco | Arquivo de execução |
+|--------|------|---------------------|
+| 1 | Contexto histórico e monetário | [`respostas/sessao-01-contexto-historico.md`](./respostas/sessao-01-contexto-historico.md) |
+| 2 | Mecanismo técnico do Bitcoin | [`respostas/sessao-02-mecanismo-tecnico.md`](./respostas/sessao-02-mecanismo-tecnico.md) |
+| 3 | Bitcoin como bem monetário | [`respostas/sessao-03-bitcoin-reserva-de-valor.md`](./respostas/sessao-03-bitcoin-reserva-de-valor.md) |
+| 4 | Síntese e análise cruzada | [`respostas/sessao-04-sintese-cruzada.md`](./respostas/sessao-04-sintese-cruzada.md) |
 
-Cada sessão de prompts está documentada em `/respostas/`, incluindo:
-- Prompt utilizado e variações testadas
-- Avaliação da qualidade da resposta (⭐ 1–5)
-- Observações e ajustes realizados
-- **"Cicatrizes"** — o que não funcionou e por quê
+**Fluxo por prompt:**
+1. Abra o arquivo da sessão correspondente
+2. Copie o texto do prompt
+3. Cole no campo de chat do NotebookLM e envie
+4. Cole a resposta no bloco indicado do arquivo
+5. Preencha o scorecard (G / A / P / U / S)
+6. Registre observações e cicatrizes
+7. Se o score for < 7, teste a variação refinada documentada em [`processo/engenharia-de-prompts.md`](./processo/engenharia-de-prompts.md)
+
+### Fase 5 — Finalização do Portfólio
+
+Após completar as 4 sessões:
+1. Revise `miniguia.md` e substitua os resumos pelas sínteses que emergiram das melhores respostas
+2. Em `processo/engenharia-de-prompts.md`, substitua os blocos **"Resposta esperada (simulada)"** pelas respostas reais que obteve
+3. Faça o commit final no GitHub com mensagem: `feat: adiciona respostas reais e finaliza documentação`
+
+### Rubrica de Avaliação
+
+Cada resposta é pontuada em 5 dimensões (0–2 cada), totalizando 10 pontos:
+
+| Dimensão | O que avalia |
+|----------|--------------|
+| **G** — Grounding | Citou fontes com precisão (autor, obra, trecho)? |
+| **A** — Profundidade Analítica | Foi além da descrição? Explicou causas e mecanismos? |
+| **P** — Precisão Conceitual | Conceitos corretos e completos, sem distorções? |
+| **U** — Usabilidade | Estruturado para revisão (tabela, etapas, escaneável)? |
+| **S** — Síntese Cross-source | Integrou múltiplas fontes de forma coerente? |
+
+| Pontuação | Classificação |
+|-----------|---------------|
+| 0–3 | ❌ Insuficiente — revisar o prompt |
+| 4–5 | 🟡 Regular — usar com ressalvas |
+| 6–7 | 🟢 Bom — útil para estudo |
+| 8–9 | 🔵 Excelente — reutilizável sem ajustes |
+| 10 | 🏆 Ideal — guardar como referência |
 
 ---
 

@@ -73,7 +73,7 @@ Os **Ciclos de Gartner** são usados para modelar as ondas de adoção: cada ond
 ---
 
 ### Fonte 5 — Learn Me A Bitcoin
-**Autor**: Greg Walker | **Desde**: 2015 | **Idioma**: Inglês | **URL**: https://learnmeabitcoin.com/beginners/
+**Autor**: Greg Walker | **Desde**: 2015 | **Idioma**: Inglês | **Arquivo**: `fontes/learnmeabitcoin-guia-iniciantes.pdf` | **Site original**: https://learnmeabitcoin.com
 
 O site de Greg Walker é o complemento pedagógico ideal para o whitepaper de Nakamoto. Enquanto o whitepaper pressupõe familiaridade técnica, o learnmeabitcoin.com explica cada conceito com diagramas, analogias e exemplos de dados reais da rede Bitcoin.
 
